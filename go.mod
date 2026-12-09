@@ -7,7 +7,7 @@ toolchain go1.27.5
 require (
 	github.com/dustin/go-humanize v1.1.0
 	github.com/nmiyake/pkg/gofiles v1.2.0
-	github.com/palantir/amalgomate v1.63.0
+	github.com/palantir/amalgomate v1.64.0
 	github.com/palantir/godel/v2 v2.208.0
 	github.com/palantir/okgo v1.77.0
 	github.com/palantir/outparamcheck v1.43.0
