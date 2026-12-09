@@ -114,7 +114,7 @@ github.com/palantir/okgo/okgotester
 ## explicit; go 1.27.0
 github.com/palantir/outparamcheck
 github.com/palantir/outparamcheck/outparamcheck
-# github.com/palantir/pkg v1.3.0
+# github.com/palantir/pkg v1.4.0
 ## explicit; go 1.27.0
 github.com/palantir/pkg
 # github.com/palantir/pkg/cobracli v1.4.0
